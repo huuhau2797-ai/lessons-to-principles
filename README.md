@@ -1,0 +1,28 @@
+# Lessons To Principles
+
+Turning real failure lessons into short, reusable AI principles.
+
+[Đọc bản tiếng Việt](README.vi.md)
+
+## Why this exists
+
+This comes from a working personal AI system, not from theory: each principle here was written after a real task went wrong, then kept only if it changed later decisions. The Vietnamese original is kept alongside so nothing is lost in translation.
+
+## What's inside
+
+- From a real failure to a lesson record to a short principle.
+- When a lesson earns a place in a skill sheet, and when it does not.
+
+Full content: [docs/principles.md](docs/principles.md).
+
+## How to use it
+
+Read the sheet before the task, not after. Pick the principles that match your task, apply their checkpoints while working, and note which ones actually changed a decision — those are the ones worth keeping in your own system.
+
+## Status
+
+First public edition, content filled and translated from the Vietnamese original. Topics: lessons-learned, ai-agents, knowledge-management.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
