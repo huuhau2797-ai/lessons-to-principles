@@ -1,12 +1,17 @@
 # Lessons To Principles
 
-Turning real failure lessons into short, reusable AI principles.
+# Your agent keeps making the same mistake. Mine writes it down.
+
+**Turn real failures into short principles your agent actually follows next time.**
+
+Every failure teaches something. Almost none of it survives the session. The lesson stays in a chat log, the context resets, and the same mistake ships again next week. The fix isn't a bigger memory — it's distilling failures into principles short enough to load and sharp enough to change decisions.
+
+Every principle here was written after a real task went wrong in a
+working personal AI system, and kept only if it changed later
+decisions. Battle-tested, not brainstormed. Nothing theoretical,
+nothing decorative.
 
 [Đọc bản tiếng Việt](README.vi.md)
-
-## Why this exists
-
-This comes from a working personal AI system, not from theory: each principle here was written after a real task went wrong, then kept only if it changed later decisions. The Vietnamese original is kept alongside so nothing is lost in translation.
 
 ## What's inside
 
@@ -17,16 +22,15 @@ Full content: [docs/principles.md](docs/principles.md).
 
 ## How to use it
 
-Read the sheet before the task, not after. Pick the principles that match your task, apply their checkpoints while working, and note which ones actually changed a decision — those are the ones worth keeping in your own system.
+Load the sheet before the task, not after. Apply its checkpoints
+while working. Keep the principles that actually changed a decision —
+those are the ones worth building your own system on.
 
-## Status
-
-First public edition, content filled and translated from the Vietnamese original. Topics: lessons-learned, ai-agents, knowledge-management.
+Fail once. Learn forever.
 
 ## License
 
 MIT. See [LICENSE](LICENSE).
 
-## Acknowledgment
-
-These principles were distilled from published research and open-source projects, then rewritten and tested in a working personal AI system.
+*Battle-tested in a working personal AI system, where every
+principle was written after a real task went wrong.*
